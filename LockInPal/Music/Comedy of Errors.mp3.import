@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://drcngi3iyfd4a"
+path="res://.godot/imported/Comedy of Errors.mp3-a5c60401d4868dc29d46dfacb4f2bce9.mp3str"
+
+[deps]
+
+source_file="res://Music/Comedy of Errors.mp3"
+dest_files=["res://.godot/imported/Comedy of Errors.mp3-a5c60401d4868dc29d46dfacb4f2bce9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

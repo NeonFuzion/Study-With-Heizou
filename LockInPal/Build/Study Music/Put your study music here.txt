@@ -1,0 +1,2 @@
+Drop .mp3, .ogg or .wav files in this folder.
+LockInPal shuffles them while a focus session is running.

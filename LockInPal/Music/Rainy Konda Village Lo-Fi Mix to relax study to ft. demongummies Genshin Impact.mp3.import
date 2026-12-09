@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cys48oudao8ja"
+path="res://.godot/imported/Rainy Konda Village Lo-Fi Mix to relax study to ft. demongummies Genshin Impact.mp3-5cae6b4e0a325d732b7d86525e118159.mp3str"
+
+[deps]
+
+source_file="res://Music/Rainy Konda Village Lo-Fi Mix to relax study to ft. demongummies Genshin Impact.mp3"
+dest_files=["res://.godot/imported/Rainy Konda Village Lo-Fi Mix to relax study to ft. demongummies Genshin Impact.mp3-5cae6b4e0a325d732b7d86525e118159.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
